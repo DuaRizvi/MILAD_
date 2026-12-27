@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Milad Invitation</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&family=Great+Vibes&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- BACKGROUND MUSIC -->
+    <audio id="backgroundAudio" loop>
+        <source src="MANQABATT.mp3" type="audio/mpeg">
+    </audio>
+
+    <!-- MUSIC BUTTON -->
+    <button id="soundToggle" class="sound-toggle" type="button">
+        <span id="soundIcon">♪</span>
+        <span id="soundLabel">Play Music</span>
+    </button>
+
+
+    <!-- SCREEN 1: ROYAL NAVY & GOLD COVER -->
+
+<!-- SCREEN 1: FULL-SCREEN FLORAL COVER -->
+
+<section id="welcomeScreen" class="welcome-screen">
+
+    <div class="cover-card" id="coverCard">
+
+        <img
+            src="cover.jfif"
+            alt="Milad invitation floral arch"
+            class="cover-image"
+        >
+
+        <button
+            id="openEnvelope"
+            class="cover-tap-area"
+            type="button"
+            aria-label="Open your Milad invitation"
+        >
+            <span class="sr-only">Open invitation</span>
+        </button>
+
+    </div>
+
+</section>
+
+<!-- SCREEN 2: SCROLLABLE MILAD INVITATION -->
+
+<main id="invitationScreen" class="invitation-page hidden">
+
+    <!-- SECTION 1: MEHRAB INTRODUCTION -->
+    <section class="mehrab-section">
+
+        <div class="invitation-intro">
+
+            <p class="bismillah" lang="ar" dir="rtl">
+                بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ
+            </p>
+
+            <p class="eyebrow">IN THE NAME OF ALLAH</p>
+
+            <h1>Milad Gathering</h1>
+
+            <p class="subtitle">
+                An Evening of Blessings &amp; Devotion
+            </p>
+
+            <div class="divider"></div>
+
+            <h2>You Are Cordially Invited</h2>
+
+            <p class="intro-copy">
+                With the blessings of Allah Almighty,
+                we cordially invite you to join us for
+                a beautiful gathering of Milad.
+            </p>
+
+            <p class="intro-copy">
+                Let us come together to celebrate this
+                blessed occasion with love, devotion
+                and heartfelt duas.
+            </p>
+
+            <p class="footer-note">
+                Your presence and duas will mean a lot to us.
+            </p>
+
+        </div>
+
+        <div class="scroll-indicator">
+            <span>SCROLL TO EXPLORE</span>
+            <span>↓</span>
+        </div>
+
+    </section>
+
+
+    <!-- SECTION 2: DATE -->
+   <!-- SECTION 2: DATE & COUNTDOWN -->
+<section class="event-section date-section">
+    <div class="event-display reveal-item">
+
+        <span class="detail-flower">✿</span>
+
+        <p class="detail-label">SAVE THE DATE</p>
+
+        <h2>The Day</h2>
+
+        <p class="event-value">Friday</p>
+        <p class="event-date">15 January 2027</p>
+
+        <div class="dua-divider">✧ ❀ ✧</div>
+
+        <p class="detail-label">COUNTDOWN TO MILAD</p>
+
+        <div class="countdown">
+            <div class="countdown-unit">
+                <span id="days">00</span>
+                <small>Days</small>
+            </div>
+
+            <div class="countdown-unit">
+                <span id="hours">00</span>
+                <small>Hours</small>
+            </div>
+
+            <div class="countdown-unit">
+                <span id="minutes">00</span>
+                <small>Minutes</small>
+            </div>
+
+            <div class="countdown-unit">
+                <span id="seconds">00</span>
+                <small>Seconds</small>
+            </div>
+        </div>
+
+        <p class="countdown-note">
+            A blessed gathering awaits...
+        </p>
+
+    </div>
+</section>
+
+    <!-- SECTION 3: TIME -->
+   
+<!-- SECTION 3: TIME -->
+<section class="event-section time-section">
+    <div class="event-display reveal-item">
+
+        <span class="detail-flower">❀</span>
+
+        <p class="detail-label">THE EVENING BEGINS</p>
+
+        <h2>Event Timings</h2>
+
+        <p class="event-value">8:00 PM</p>
+        <p class="event-date">Friday, 15 January 2027</p>
+
+        <div class="dua-divider">✧ ❀ ✧</div>
+
+        <p class="detail-label">CURRENT TIME IN KARACHI</p>
+
+        <div class="live-clock">
+            <span id="liveClock">08:00:00 PM</span>
+        </div>
+
+        <p class="clock-date" id="clockDate">
+            Karachi, Pakistan
+        </p>
+
+        <p class="countdown-note">
+            We await your presence with love and duas.
+        </p>
+
+    </div>
+</section>
+
+    <!-- SECTION 4: VENUE -->
+    
+<!-- SECTION 4: VENUE -->
+<section class="event-section venue-section">
+    <div class="event-display reveal-item">
+
+        <span class="detail-flower">✿</span>
+
+        <p class="detail-label">THE GATHERING PLACE</p>
+
+        <h2>Our Venue</h2>
+
+        <p class="event-value">C-43, Block 10</p>
+
+        <p class="event-address">
+            Federal B Area, Karachi
+        </p>
+
+        <div class="dua-divider">✧ ❀ ✧</div>
+
+        <p class="countdown-note">
+            We look forward to welcoming you.
+        </p>
+
+       <a
+    class="location-link"
+    href="https://maps.app.goo.gl/EEyPRzusNMTS8cRK9?g_st=ai"
+    target="_blank"
+    rel="noopener noreferrer">
+    View Location ↗
+</a>
+
+    </div>
+</section>
+
+
+    <!-- SECTION 5: CLOSING -->
+    <section class="event-section closing-section">
+
+        <div class="event-display reveal-item">
+
+            <p class="detail-label">WITH LOVE &amp; DUAS</p>
+
+            <h2>A Blessed Gathering</h2>
+
+            <p class="host-line">
+                Hosted with love <br>
+            </p>
+
+            <div class="dua-divider">✧ ❀ ✧</div>
+
+            <p class="closing-dua">
+                May Allah bless this gathering
+                with peace, love and countless blessings.
+            </p>
+
+            <p class="salawat" lang="ar" dir="rtl">
+            </p>
+
+            <div class="bottom-flourish">✧ ❀ ✧</div>
+
+            <button id="shareButton" class="share-button" type="button">
+                Share Invitation
+            </button>
+
+        </div>
+
+    </section>
+
+</main>
+    <script src="script.js"></script>
+
+</body>
+</html>
